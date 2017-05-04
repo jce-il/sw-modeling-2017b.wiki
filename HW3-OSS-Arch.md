@@ -2,8 +2,8 @@
 
 | # | Student | Chapter | Project | Summary |
 |---|---------|---------|---------|---------|
-| 0 | @student| [example-kafka-chapter] | [kafka-project]            | [kafka-summary] |
 | 1 | Eli     | [Jupyter Notebook]      | [Jupyter Notebook-project] | [Jupyter Notebook-summary] |
+| 2 | @Phillip| [example-kafka-chapter] | [kafka-project]            | [kafka-summary] |
 
 <!-- Links -->
 [example-kafka-chapter]: https://delftswa.gitbooks.io/desosa-2017/content/kafka/chapter.html
