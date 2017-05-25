@@ -18,7 +18,7 @@
 
 [Jupyter Notebook]: https://delftswa.gitbooks.io/desosa-2017/content/jupyter/chapter.html
 [Jupyter Notebook-project]: https://delftswa.gitbooks.io/desosa-2017/content/jupyter/chapter.html
-[Jupyter Notebook-Presentation]: 
+[Jupyter Notebook-Presentation]: https://github.com/Elisj52/Jupyter-Notebook-Homework-3/blob/master/Homework3%20Jupyter%20Notebook.pptx
 
 [Node-Project]: https://github.com/nodejs/node
 [Node.js]: https://delftswa.gitbooks.io/desosa-2017/content/node/chapter.html
