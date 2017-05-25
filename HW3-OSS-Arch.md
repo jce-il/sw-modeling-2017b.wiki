@@ -5,6 +5,7 @@
 | 1 | Eli      | [Jupyter Notebook]      | [Jupyter Notebook-project] | [Jupyter Notebook-summary] |
 | 2 | @Phillip | [example-kafka-chapter] | [kafka-project]            | [kafka-summary] |
 | 2 | @turner11| [vscode-chapter]        |  [VSCode-project]          | [TODO]          |
+| 3 | @ZakiNata| Node.js                 | [Node-Project]             | [Node-Summary]  |
 
 <!-- Links -->
 [example-kafka-chapter]: https://delftswa.gitbooks.io/desosa-2017/content/kafka/chapter.html
@@ -18,3 +19,6 @@
 [Jupyter Notebook]: https://delftswa.gitbooks.io/desosa-2017/content/jupyter/chapter.html
 [Jupyter Notebook-project]: https://delftswa.gitbooks.io/desosa-2017/content/jupyter/chapter.html
 [Jupyter Notebook-summary]: 
+
+[Node-Project]: https://github.com/nodejs/node
+[Node-Summary]: https://delftswa.gitbooks.io/desosa-2017/content/node/chapter.html
