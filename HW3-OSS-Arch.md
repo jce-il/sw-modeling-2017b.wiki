@@ -2,7 +2,7 @@
 
 | # | Student | Chapter | Project | Summary |
 |---|----------|---------|---------|---------|
-| 1 | Eli      | [Jupyter Notebook]      | [Jupyter Notebook-project] | [Jupyter Notebook-summary] |
+| 1 | Eli      | [Jupyter Notebook]      | [Jupyter Notebook-project] | [Jupyter Notebook-Presentation] |
 | 2 | @Phillip | [example-kafka-chapter] | [kafka-project]            | [kafka-summary] |
 | 3 | @turner11| [vscode-chapter]        |  [VSCode-project]          | [TODO]          |
 | 4 | @ZakiNata| [Node.js]          | [Node-Project]             | ...             |
