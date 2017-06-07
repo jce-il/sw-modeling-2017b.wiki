@@ -10,7 +10,7 @@
 <!-- Links -->
 [example-kafka-chapter]: https://delftswa.gitbooks.io/desosa-2017/content/kafka/chapter.html
 [kafka-project]: https://kafka.apache.org/
-[kafka-summary]: ./Kafak.md
+[kafka-summary]: https://github.com/PhillipKatz/Homework3/blob/master/Kafka.pptx
 
 [vscode-chapter]: https://delftswa.gitbooks.io/desosa-2017/content/vscode/chapter.html
 [VSCode-project]: https://github.com/Microsoft/vscode
