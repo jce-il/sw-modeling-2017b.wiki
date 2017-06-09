@@ -6,6 +6,7 @@
 | 2 | @Phillip | [example-kafka-chapter] | [kafka-project]            | [kafka-summary] |
 | 3 | @turner11| [vscode-chapter]        |  [VSCode-project]          | [TODO]          |
 | 4 | @ZakiNata| [Node.js]          | [Node-Project]             | ...             |
+| 5 | @ilyakrasnov| TODO          | [homebrew]             | ...             |
 
 <!-- Links -->
 [example-kafka-chapter]: https://delftswa.gitbooks.io/desosa-2017/content/kafka/chapter.html
@@ -22,3 +23,5 @@
 
 [Node-Project]: https://github.com/nodejs/node
 [Node.js]: https://delftswa.gitbooks.io/desosa-2017/content/node/chapter.html
+
+[homebrew]: https://brew.sh/
