@@ -27,6 +27,6 @@
 
 [homebrew]: https://brew.sh/
 
-[matplotlib-chapter] : https://delftswa.gitbooks.io/desosa-2017/content/matplotlib/chapter.html
-[matplotlib] : https://matplotlib.org/
+[matplotlib-chapter]: https://delftswa.gitbooks.io/desosa-2017/content/matplotlib/chapter.html
+[matplotlib]: https://matplotlib.org/
 
