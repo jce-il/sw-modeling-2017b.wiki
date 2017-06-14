@@ -7,7 +7,7 @@
 | 3 | @turner11| [vscode-chapter]        |  [VSCode-project]          | [TODO]          |
 | 4 | @ZakiNata| [Node.js]          | [Node-Project]             | ...             |
 | 5 | @ilyakrasnov| TODO          | [homebrew]             | ...             |
-| 6 | @leahpar47| [matplotlib-chapter]          | [matplotlib]             | ...             |
+| 6 | @leahpar47| [matplotlib-chapter]          | [matplotlib]             | [matplotlib-summury]|
 
 <!-- Links -->
 [example-kafka-chapter]: https://delftswa.gitbooks.io/desosa-2017/content/kafka/chapter.html
@@ -29,4 +29,5 @@
 
 [matplotlib-chapter]: https://delftswa.gitbooks.io/desosa-2017/content/matplotlib/chapter.html
 [matplotlib]: https://matplotlib.org/
+[matplotlib-summury]: https://github.com/jce-il-ex/git-immersion-sw-modeling-17b-leahpar47/blob/master/matplolib-presentation.pptx
 
