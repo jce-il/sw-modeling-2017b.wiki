@@ -6,7 +6,7 @@
 | 2 | @Phillip | [example-kafka-chapter] | [kafka-project]            | [kafka-summary] |
 | 3 | @turner11| [vscode-chapter]        |  [VSCode-project]          | [TODO]          |
 | 4 | @ZakiNata| [Node.js]          | [Node-Project]             | ...             |
-| 5 | @ilyakrasnov| TODO          | [homebrew]             | ...             |
+| 5 | @ilyakrasnov| ---          | [homebrew]             | [Homebrew-talk]             |
 | 6 | @leahpar47| [matplotlib-chapter]          | [matplotlib]             | [matplotlib-summury]|
 
 <!-- Links -->
@@ -26,6 +26,7 @@
 [Node.js]: https://delftswa.gitbooks.io/desosa-2017/content/node/chapter.html
 
 [homebrew]: https://brew.sh/
+[Homebrew-talk]: https://github.com/ilyakrasnov/homebrew_talk
 
 [matplotlib-chapter]: https://delftswa.gitbooks.io/desosa-2017/content/matplotlib/chapter.html
 [matplotlib]: https://matplotlib.org/
